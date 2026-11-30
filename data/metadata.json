@@ -1,22 +1,22 @@
 {
   "dataset": "YC Startups Context",
-  "generated_at_utc": "2026-11-23T18:28:29.519862+00:00",
-  "source_last_updated": "2026-11-23T04:50:38.067Z",
+  "generated_at_utc": "2026-11-30T19:29:47.785931+00:00",
+  "source_last_updated": "2026-11-30T05:15:22.832Z",
   "source_metadata_url": "https://yc-oss.github.io/api/meta.json",
   "source_companies_url": "https://yc-oss.github.io/api/companies/all.json",
   "scope": {
     "batch_year_min": 2022,
     "batch_year_max": 2026
   },
-  "source_total_companies": 6407,
-  "included_companies": 3189,
+  "source_total_companies": 6409,
+  "included_companies": 3188,
   "excluded_records_without_recognized_batch": 1,
   "counts_by_batch": {
     "Fall 2024": 94,
     "Fall 2025": 146,
     "Fall 2026": 238,
     "Spring 2025": 143,
-    "Spring 2026": 193,
+    "Spring 2026": 192,
     "Summer 2022": 233,
     "Summer 2023": 220,
     "Summer 2024": 248,
