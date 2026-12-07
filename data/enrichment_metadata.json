@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-11-30T19:29:48.362500+00:00",
+  "generated_at_utc": "2026-12-07T19:55:37.843112+00:00",
   "input": "data/companies.json",
-  "companies_enriched": 3188,
+  "companies_enriched": 3186,
   "outputs": [
     "data/companies_enriched.csv",
     "data/companies_enriched.json",
@@ -25,16 +25,16 @@
   "evidence_policy": "Do not enter founder, funding, investor, or revenue claims without a source URL. Leave unknowns empty. Do not treat search-result snippets as verified evidence.",
   "category_counts": {
     "AI / machine learning": 1304,
-    "B2B": 376,
+    "B2B": 377,
     "Climate, energy & agriculture": 11,
     "Commerce & marketplaces": 51,
     "Consumer": 55,
-    "Developer infrastructure & tools": 620,
+    "Developer infrastructure & tools": 619,
     "Education & learning": 19,
-    "Financial technology": 283,
+    "Financial technology": 282,
     "Government": 10,
     "Healthcare & life sciences": 172,
-    "Industrial & hard tech": 201,
+    "Industrial & hard tech": 200,
     "Logistics & mobility": 29,
     "Real estate & construction": 27,
     "Security & compliance": 30
